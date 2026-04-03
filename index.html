@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elephant Bar - Digital Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <div class="noise-overlay"></div>
+        <div class="light-beam beam-1"></div>
+        <div class="light-beam beam-2"></div>
+        <div class="ambient-glow"></div>
+    </div>
+    
+    <div class="container">
+        <header class="glass-panel header">
+            <div class="logo-container">
+                <div class="logo-circle">
+                    <img src="logo.jpg" alt="Elephant Bar Logo" class="main-logo">
+                </div>
+                <h1>Elephant Bar</h1>
+                <p>Coffe.Bakery.Pastries</p>
+            </div>
+        </header>
+
+        <nav class="glass-panel navigation">
+            <ul>
+                <li class="active"><a href="#coffee">Coffe</a></li>
+                <li class="dot"><i class="fa-solid fa-circle"></i></li>
+                <li><a href="#bakery">Bakery</a></li>
+                <li class="dot"><i class="fa-solid fa-circle"></i></li>
+                <li><a href="#pastries">Pastries</a></li>
+            </ul>
+        </nav>
+
+        <main class="menu-grid">
+            
+            <div class="glass-panel product-card" id="coffee">
+    <div class="image-wrapper">
+        <img src="latte.jpg" alt="Spanish Latte">
+    </div>
+    <div class="card-info">
+        <h3>Spanish Latte</h3>
+        <div class="divider"></div>
+        <p class="price">100.00 EGP</p>
+    </div>
+</div>
+            <div class="glass-panel product-card">
+                <div class="image-wrapper">
+                    <img src="z.jpg" alt="Caramel Frappuccino">
+                </div>
+                <div class="card-info">
+                    <h3>Caramel Frappuccino</h3>
+                    <div class="divider"></div>
+                    <p class="price">100.00 EGP</p>
+                </div>
+            </div>
+
+            <div class="glass-panel product-card" id="bakery">
+                <div class="image-wrapper">
+                    <img src="q.jpg" alt="Cheese Lovers Sandwich">
+                </div>
+                <div class="card-info">
+                    <h3>Cheese Lovers Sandwich</h3>
+                    <div class="divider"></div>
+                    <p class="price">135.00 EGP</p>
+                </div>
+            </div>
+
+            <div class="product-card-container">
+                <div class="stacked-layer layer-2"></div>
+                <div class="stacked-layer layer-1"></div>
+                <div class="glass-panel product-card stacked-top">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1554433607-66b5efe9d304?q=80&w=400&auto=format&fit=crop" alt="Turkey Sandwich">
+                    </div>
+                    <div class="card-info">
+                        <h3>Turkey Sandwich</h3>
+                        <div class="divider"></div>
+                        <p class="price">145.00 EGP</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-panel product-card" id="pastries">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?q=80&w=400&auto=format&fit=crop" alt="Tiramisu">
+                </div>
+                <div class="card-info">
+                    <h3>Tiramisu Special</h3>
+                    <div class="divider"></div>
+                    <p class="price">90.00 EGP</p>
+                </div>
+            </div>
+
+            <div class="glass-panel product-card">
+                 <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?q=80&w=400&auto=format&fit=crop" alt="orange juice">
+                </div>
+                <div class="card-info">
+                    <h3>orange juice</h3>
+                    <div class="divider"></div>
+                    <p class="price">100.00 EGP</p>
+                </div>
+            </div>
+
+            <div class="product-card-container">
+                <div class="stacked-layer layer-q2"></div>
+                <div class="stacked-layer layer-q1"></div>
+                <div class="glass-panel qr-card stacked-top">
+                    <div class="qr-inner">
+                        <svg class="circular-text" viewBox="0 0 100 100">
+                            <path d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" id="circle" fill="none" />
+                            <text>
+                                <textPath href="#circle" startOffset="0%" class="text-path">
+                                    SCAN TO VIEW OUR FULL MENU • SCAN TO VIEW OUR FULL MENU • 
+                                </textPath>
+                            </text>
+                        </svg>
+                        <div class="qr-code-box">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://luvvkitty.github.io/elephant-menu/&bgcolor=FFFFFF&color=1b2f23" alt="QR Code" class="qr-image">
+                            <div class="qr-center-icon">
+                                <i class="fa-solid fa-mug-hot"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-panel product-card">
+                 <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?q=80&w=400&auto=format&fit=crop" alt="Ferrero Rocher Cake">
+                </div>
+                <div class="card-info">
+                    <h3>cinnamon roll</h3>
+                    <div class="divider"></div>
+                    <p class="price">90.00 EGP</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="glass-panel footer">
+            <div class="footer-left">
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/elephant_coffee_bar_eg" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-center">
+                <h2 style="font-size: 1rem; opacity: 0.8;">Elephant Coffee Bar</h2>
+            </div>
+            
+            <div class="footer-right">
+                <div class="contact-indicator">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Zagazig, Egypt</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
